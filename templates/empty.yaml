@@ -1,0 +1,6 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: 'Empty stack - used as starting point for CloudFormation imports'
+Resources:
+  Placeholder:
+    Type: AWS::CloudFormation::WaitConditionHandle
+    # This is a dummy resource. It will be replaced when we import real resources.
