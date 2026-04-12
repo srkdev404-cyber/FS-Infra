@@ -1,0 +1,228 @@
+================================================
+NETWORK RESOURCE DISCOVERY (SAFE TABLE FORMAT)
+Generated: Friday 10 April 2026 11:03:27 PM IST
+================================================
+
+=== VPCs ===
+---------------------------------------------------------
+|                     DescribeVpcs                      |
++----------------+------------+-------------------------+
+|      CIDR      |   State    |          VpcId          |
++----------------+------------+-------------------------+
+|  10.5.0.0/16   |  available |  vpc-0a58ae586ddb91824  |
+|  10.100.0.0/16 |  available |  vpc-09b40973c8d54bfd4  |
++----------------+------------+-------------------------+
+
+=== Subnets ===
+--------------------------------------------------------------------------------------------------
+|                                         DescribeSubnets                                        |
++------------+------------------+---------+----------------------------+-------------------------+
+|     AZ     |      CIDR        | Public  |         SubnetId           |          VpcId          |
++------------+------------------+---------+----------------------------+-------------------------+
+|  us-east-1a|  10.100.20.0/24  |  False  |  subnet-05b4799518301645c  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1b|  10.100.101.0/24 |  True   |  subnet-094dac6d000fbaaa3  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1a|  10.5.0.0/19     |  True   |  subnet-0646aee2ab2a93c07  |  vpc-0a58ae586ddb91824  |
+|  us-east-1a|  10.100.4.0/24   |  False  |  subnet-00d71d6aab112c5da  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1b|  10.100.11.0/24  |  False  |  subnet-05d050244c39f396d  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1b|  10.100.2.0/25   |  False  |  subnet-021c0f9434d368b69  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1a|  10.100.30.0/24  |  True   |  subnet-0b0c2ac3e1cd1c8c7  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1b|  10.100.31.0/24  |  False  |  subnet-057d21a9661fa970f  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1b|  10.100.51.0/24  |  False  |  subnet-06baba15fab5c4793  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1c|  10.5.32.0/19    |  True   |  subnet-0b50796627013123b  |  vpc-0a58ae586ddb91824  |
+|  us-east-1a|  10.100.100.0/24 |  True   |  subnet-081ccd8751cd2699f  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1d|  10.100.0.64/26  |  False  |  subnet-0395a47513875b2e9  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1b|  10.100.41.0/24  |  False  |  subnet-094c01fc6af5ed354  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1c|  10.100.1.128/25 |  False  |  subnet-0c8efb4f64f6a98be  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1a|  10.5.96.0/19    |  False  |  subnet-03013d3c1e7e762c5  |  vpc-0a58ae586ddb91824  |
+|  us-east-1d|  10.5.160.0/19   |  False  |  subnet-0a3302e5224cc7c56  |  vpc-0a58ae586ddb91824  |
+|  us-east-1d|  10.100.2.128/25 |  False  |  subnet-0eca0e469a4a81ebf  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1c|  10.100.0.128/26 |  False  |  subnet-02987ed618570419a  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1c|  10.5.128.0/19   |  False  |  subnet-0bf01fa0ffed12ae2  |  vpc-0a58ae586ddb91824  |
+|  us-east-1b|  10.100.5.0/24   |  False  |  subnet-0bfcef7232857e29d  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1a|  10.100.40.0/24  |  False  |  subnet-01c85fda08f601507  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1a|  10.100.50.0/24  |  False  |  subnet-0028a21fb46fe25cc  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1e|  10.100.3.0/25   |  False  |  subnet-058fb718e3d87ff92  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1d|  10.5.64.0/19    |  True   |  subnet-03d02788197899785  |  vpc-0a58ae586ddb91824  |
+|  us-east-1a|  10.100.1.0/25   |  False  |  subnet-058c8bc090b6a7c97  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1b|  10.100.21.0/24  |  False  |  subnet-010e9eb9dce45602e  |  vpc-09b40973c8d54bfd4  |
+|  us-east-1a|  10.100.10.0/24  |  False  |  subnet-03fbc4c2f7df8fd03  |  vpc-09b40973c8d54bfd4  |
++------------+------------------+---------+----------------------------+-------------------------+
+
+=== Internet Gateways ===
+-----------------------------------------------------------------
+|                   DescribeInternetGateways                    |
++------------------------+------------+-------------------------+
+|          IGWId         |   State    |          VpcId          |
++------------------------+------------+-------------------------+
+|  igw-001f2d2e9a985c51b |  available |  vpc-0a58ae586ddb91824  |
+|  igw-010420f2f1bdf8de5 |  available |  vpc-09b40973c8d54bfd4  |
++------------------------+------------+-------------------------+
+
+=== Route Tables ===
+----------------------------------------------------
+|                DescribeRouteTables               |
++------------------------+-------------------------+
+|          RTId          |          VpcId          |
++------------------------+-------------------------+
+|  rtb-07f9399f961d9c92f |  vpc-09b40973c8d54bfd4  |
+|  rtb-0fef5d6d8ffcfc91b |  vpc-09b40973c8d54bfd4  |
+|  rtb-0b87d318d17205ceb |  vpc-09b40973c8d54bfd4  |
+|  rtb-0d0861e54ccf343bb |  vpc-0a58ae586ddb91824  |
+|  rtb-0b63014ef2526a35b |  vpc-09b40973c8d54bfd4  |
+|  rtb-02aa48dfe4429c0dc |  vpc-09b40973c8d54bfd4  |
+|  rtb-02f5060493b32d4da |  vpc-09b40973c8d54bfd4  |
+|  rtb-0806194de7b992d49 |  vpc-09b40973c8d54bfd4  |
+|  rtb-0d0f4562479ec137e |  vpc-09b40973c8d54bfd4  |
++------------------------+-------------------------+
+
+=== Route Table Associations ===
+------------------------------------------------------------
+|                    DescribeRouteTables                   |
++-----------------------------+----------------------------+
+|           AssocId           |         SubnetId           |
++-----------------------------+----------------------------+
+|  rtbassoc-093c6647103a8dedc |  subnet-057d21a9661fa970f  |
+|  rtbassoc-0742589dad6de8f60 |  subnet-094c01fc6af5ed354  |
+|  rtbassoc-0c79b6ebecabdb261 |  subnet-010e9eb9dce45602e  |
+|  rtbassoc-0b8a662b1c0cbe3a4 |  subnet-05d050244c39f396d  |
+|  rtbassoc-0fa01b92b1739fe2a |  subnet-0028a21fb46fe25cc  |
+|  rtbassoc-0e1057065a3bc3311 |  None                      |
+|  rtbassoc-032da6cb77912a5ce |  None                      |
+|  rtbassoc-0c6e3f6ced4f23cd2 |  subnet-03fbc4c2f7df8fd03  |
+|  rtbassoc-02a24b757a1124b12 |  subnet-01c85fda08f601507  |
+|  rtbassoc-095c51f1536abae41 |  subnet-0b0c2ac3e1cd1c8c7  |
+|  rtbassoc-08677913af5b53f78 |  subnet-06baba15fab5c4793  |
+|  rtbassoc-07f613e06d5db7e5c |  subnet-094dac6d000fbaaa3  |
+|  rtbassoc-037954c35e2392d43 |  subnet-05b4799518301645c  |
+|  rtbassoc-02c7d59db6272dd22 |  subnet-081ccd8751cd2699f  |
+|  rtbassoc-0507b09da9805e405 |  subnet-058c8bc090b6a7c97  |
+|  rtbassoc-050aa894aea1845bc |  subnet-0c8efb4f64f6a98be  |
+|  rtbassoc-02d4c89ba0f8f1c45 |  subnet-058fb718e3d87ff92  |
+|  rtbassoc-04940643b9d71906d |  subnet-0eca0e469a4a81ebf  |
+|  rtbassoc-06586a2350c70a89b |  subnet-021c0f9434d368b69  |
++-----------------------------+----------------------------+
+
+=== Elastic IPs ===
+--------------------------------------------------
+|                DescribeAddresses               |
++-----------------------------+------------------+
+|        AllocationId         |    PublicIP      |
++-----------------------------+------------------+
+|  eipalloc-0af87ed1e347c6eaa |  100.48.178.50   |
+|  eipalloc-0a8ea9c2e3d8876e3 |  3.210.120.226   |
+|  eipalloc-01bfe21681370632e |  3.212.23.69     |
+|  eipalloc-03c0989236dada8b0 |  34.198.65.135   |
+|  eipalloc-072a91d8ab3550b2e |  34.202.120.63   |
+|  eipalloc-003ca7d921b580b61 |  34.239.210.191  |
+|  eipalloc-0d539c18d76660e9c |  44.196.187.41   |
+|  eipalloc-074fb3a5aeb5563d9 |  54.85.67.39     |
+|  eipalloc-03cbf54c66baec0ee |  98.89.111.209   |
++-----------------------------+------------------+
+
+=== NAT Gateways ===
+--------------------------------------------------------------------
+|                        DescribeNatGateways                       |
++------------------------+------------+----------------------------+
+|         NatGWId        |   State    |         SubnetId           |
++------------------------+------------+----------------------------+
+|  nat-0cfefce83f506be29 |  available |  subnet-094dac6d000fbaaa3  |
+|  nat-0059112d50a2a05b2 |  available |  subnet-081ccd8751cd2699f  |
++------------------------+------------+----------------------------+
+
+=== Security Groups ===
+-------------------------------------------------------------------------------------------------------
+|                                       DescribeSecurityGroups                                        |
++---------------------------------------------------+-----------------------+-------------------------+
+|                       Name                        |         SGId          |          VpcId          |
++---------------------------------------------------+-----------------------+-------------------------+
+|  dev-providers-main-sg                            |  sg-0c01e4c847ab4825f |  vpc-09b40973c8d54bfd4  |
+|  prd-usea1-dam-logger-db-sg                       |  sg-050536d7f875064e3 |  vpc-09b40973c8d54bfd4  |
+|  dev-usea1-storage-mux-20210611113516896000000001 |  sg-071d4e1fac306ab0d |  vpc-09b40973c8d54bfd4  |
+|  ubuntu-update                                    |  sg-0d47beb510543678b |  vpc-09b40973c8d54bfd4  |
+|  stripe-dev                                       |  sg-03f7b2b40791ba55f |  vpc-09b40973c8d54bfd4  |
+|  workflows-lb-sg                                  |  sg-0bdc989eb16124b90 |  vpc-09b40973c8d54bfd4  |
+|  dev-usea1-taskrouter-ecs-SG                      |  sg-0be0abab588a6eaf3 |  vpc-09b40973c8d54bfd4  |
+|  dev_allow_ssh_public                             |  sg-0416867188e13d7ea |  vpc-09b40973c8d54bfd4  |
+|  webhook-development-ec2                          |  sg-091c32300c3911280 |  vpc-09b40973c8d54bfd4  |
+|  dev-usea1-uploads                                |  sg-0b7dc3035f2f87824 |  vpc-09b40973c8d54bfd4  |
+|  dev-converse-secondary-instance-EC2              |  sg-07200f5ea9ed74e27 |  vpc-09b40973c8d54bfd4  |
+|  launch-wizard-4                                  |  sg-03d51e56f34378462 |  vpc-09b40973c8d54bfd4  |
+|  launch-wizard-5                                  |  sg-0af71405791e73ffa |  vpc-09b40973c8d54bfd4  |
+|  prd-usea1-elasticsearch-sg                       |  sg-0c014307c625137c9 |  vpc-09b40973c8d54bfd4  |
+|  dev_outbound_all                                 |  sg-09840f5a5a2018e42 |  vpc-09b40973c8d54bfd4  |
+|  corsair-sg                                       |  sg-0754a20162587af2d |  vpc-09b40973c8d54bfd4  |
+|  pclear-test-sg                                   |  sg-0665a25ae7259ed97 |  vpc-09b40973c8d54bfd4  |
+|  k8s-traffic-releasedemocluster-0dcd439d14        |  sg-0c2b27fe4d57a2e45 |  vpc-0a58ae586ddb91824  |
+|  windows-vm                                       |  sg-04c98766dd5f3cf02 |  vpc-09b40973c8d54bfd4  |
+|  feature-switch-ecs-task-sg                       |  sg-04a583c5bf41d51bd |  vpc-09b40973c8d54bfd4  |
+|  bocuma-main-dev-RDS                              |  sg-0c2d831b81a6ee64d |  vpc-09b40973c8d54bfd4  |
+|  Dev-Events-EC2                                   |  sg-078b7b146e6e19da2 |  vpc-09b40973c8d54bfd4  |
+|  dev-api-main-instance-EC2                        |  sg-045095200e794d2e8 |  vpc-09b40973c8d54bfd4  |
+|  dev-usea1-cloudrouter                            |  sg-09391776003a84cc8 |  vpc-09b40973c8d54bfd4  |
+|  development-admin-api-alb-internal               |  sg-03d0aff58cc4a020e |  vpc-09b40973c8d54bfd4  |
+|  dev-usea1-vpce-shared-20260403072609140300000001 |  sg-08d14277adf6ce718 |  vpc-09b40973c8d54bfd4  |
+|  dev-usea1-api-main-lb                            |  sg-0d4e9f952c0a0574a |  vpc-09b40973c8d54bfd4  |
+|  dev-usea1-corsair-cache                          |  sg-0e20b85e8e1575fe6 |  vpc-09b40973c8d54bfd4  |
+|  api-main-instance-dev                            |  sg-0acb4a2ae42beff95 |  vpc-09b40973c8d54bfd4  |
+|  ECS-Optimized-AMI-Test                           |  sg-0ff30bb1b8a07f3d4 |  vpc-09b40973c8d54bfd4  |
+|  feature-switch-ecs-task-sg-test                  |  sg-08b64f5641220f4cc |  vpc-09b40973c8d54bfd4  |
+|  dev-ios-testing                                  |  sg-08ff54e712bacd258 |  vpc-09b40973c8d54bfd4  |
+|  ec2-rds-1                                        |  sg-098a16d209eba0eec |  vpc-09b40973c8d54bfd4  |
+|  feature-switch-alb-sg-test                       |  sg-0e9a4ff5ec7b2c40b |  vpc-09b40973c8d54bfd4  |
+|  dev-converse-main-prv-alb                        |  sg-00efe2b44b3495c8b |  vpc-09b40973c8d54bfd4  |
+|  dev-taskrouter-main-ecs                          |  sg-0ce43155356259c1c |  vpc-09b40973c8d54bfd4  |
+|  launch-wizard-2                                  |  sg-0b879c09191e068b7 |  vpc-09b40973c8d54bfd4  |
+|  dev-usea1-providers-alb                          |  sg-0f941a7f12d8b105e |  vpc-09b40973c8d54bfd4  |
+|  launch-wizard-1                                  |  sg-024ffeafe97ddaa6d |  vpc-09b40973c8d54bfd4  |
+|  allow_dms                                        |  sg-0b033eaa120630f5a |  vpc-09b40973c8d54bfd4  |
+|  FILESTACK-ADMIN-API-DEV                          |  sg-09ad861d01913c6c5 |  vpc-09b40973c8d54bfd4  |
+|  quic-test                                        |  sg-0cd940f1008ae2910 |  vpc-09b40973c8d54bfd4  |
+|  stg-devportal-main-ecs                           |  sg-09b93cbc080c67411 |  vpc-09b40973c8d54bfd4  |
+|  Dev-dialog-main-instance                         |  sg-09e98c293673f9f24 |  vpc-09b40973c8d54bfd4  |
+|  prd-usea1-logstash-fargate-sg                    |  sg-062cce122a6185f29 |  vpc-09b40973c8d54bfd4  |
+|  prod-usea1-sg                                    |  sg-063b92fd7ba96b9b2 |  vpc-09b40973c8d54bfd4  |
+|  rds-ec2-1                                        |  sg-0e05ada9723be8e22 |  vpc-09b40973c8d54bfd4  |
+|  release-default                                  |  sg-02ff9e2d0b15bc26c |  vpc-0a58ae586ddb91824  |
+|  k8s-kubesyst-releasei-54b32dc582                 |  sg-02a5b31cfb83fe7d2 |  vpc-0a58ae586ddb91824  |
+|  eks-cluster-sg-release-demo-cluster-1834541078   |  sg-0579c780edca7d5a1 |  vpc-0a58ae586ddb91824  |
+|  testdeletesim                                    |  sg-02d0d2103225f9df2 |  vpc-09b40973c8d54bfd4  |
+|  development-webservices-lb-sg                    |  sg-06c6baae2dff91ec9 |  vpc-09b40973c8d54bfd4  |
+|  fastly-global-whitelist                          |  sg-07affe04d71dade00 |  vpc-09b40973c8d54bfd4  |
+|  launch-wizard-3                                  |  sg-0952ace8165bae9a4 |  vpc-09b40973c8d54bfd4  |
+|  stg-taskrouter-taskrouter-efs                    |  sg-096f1b8c965e8a560 |  vpc-09b40973c8d54bfd4  |
+|  dev-face-detection-lambda-sg                     |  sg-06180a6f8508bbfbd |  vpc-09b40973c8d54bfd4  |
+|  prd-usea1-dam-event-api-alb-sg                   |  sg-05c556edca000b7b2 |  vpc-09b40973c8d54bfd4  |
+|  dev-converse-main-instance-EC2                   |  sg-0ca277b18f00d81c5 |  vpc-09b40973c8d54bfd4  |
+|  development-whitelist                            |  sg-0c645e68c64d59cd6 |  vpc-09b40973c8d54bfd4  |
+|  dev-devportal-main-alb                           |  sg-01e7667ec6b256dd3 |  vpc-09b40973c8d54bfd4  |
+|  dev-redis-sg                                     |  sg-04cb9eb090d91b465 |  vpc-09b40973c8d54bfd4  |
+|  launch-wizard-6                                  |  sg-028a836b098cf719c |  vpc-09b40973c8d54bfd4  |
+|  dev-dialog-main-instance-EC2                     |  sg-093c4863209cec4f0 |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-main-sg-2                          |  sg-0ecc65ebf3037d980 |  vpc-09b40973c8d54bfd4  |
+|  development-packer                               |  sg-0ca892f66faa301bc |  vpc-09b40973c8d54bfd4  |
+|  dev_allow_inbound_all                            |  sg-008d635a6836a4490 |  vpc-09b40973c8d54bfd4  |
+|  face-detection-lambda                            |  sg-0377baa99542640ff |  vpc-09b40973c8d54bfd4  |
+|  k8s-kubesyst-releasei-faf448a31e                 |  sg-0eddcbfa97af358ba |  vpc-0a58ae586ddb91824  |
++---------------------------------------------------+-----------------------+-------------------------+
+
+=== VPC Endpoints ===
+----------------------------------------------------------------------------------------------------------------------
+|                                                DescribeVpcEndpoints                                                |
++------------------------+-----------------------------------------------------------------------------+-------------+
+|       EndpointId       |                                   Service                                   |    State    |
++------------------------+-----------------------------------------------------------------------------+-------------+
+|  vpce-0e46acdcd20c6f49d|  com.amazonaws.us-east-1.s3                                                 |  available  |
+|  vpce-0b3c173fce08c2462|  com.amazonaws.elasticache.serverless.us-east-1.vpce-svc-0f505f7247c7f1a29  |  available  |
+|  vpce-0f839576ff2c9a5d5|  com.amazonaws.elasticache.serverless.us-east-1.vpce-svc-0ee288a46ae647e72  |  available  |
+|  vpce-0e590e9819de232d7|  com.amazonaws.elasticache.serverless.us-east-1.vpce-svc-0c16766eee722f4eb  |  available  |
+|  vpce-0d29d99bc036f7fef|  com.amazonaws.elasticache.serverless.us-east-1.vpce-svc-0f8c3c630f8e1d433  |  available  |
+|  vpce-0cdc266871ed94b54|  com.amazonaws.elasticache.serverless.us-east-1.vpce-svc-09428b588d60b8fdf  |  available  |
+|  vpce-03cd54844a3eca686|  com.amazonaws.elasticache.serverless.us-east-1.vpce-svc-0f18d41e15ed4aaad  |  available  |
+|  vpce-0c00b1a2cf8f290af|  com.amazonaws.us-east-1.secretsmanager                                     |  available  |
+|  vpce-0f4c8082de891941b|  com.amazonaws.us-east-1.ecr.api                                            |  available  |
+|  vpce-06c5b6764da44a1a1|  com.amazonaws.us-east-1.ecr.dkr                                            |  available  |
+|  vpce-0a77aab5fca1422ba|  com.amazonaws.us-east-1.sqs                                                |  available  |
+|  vpce-02910a65b7e3f314d|  com.amazonaws.us-east-1.kms                                                |  available  |
+|  vpce-0012edecf26898650|  com.amazonaws.us-east-1.sts                                                |  available  |
+|  vpce-04e3035c0a0bfe30f|  com.amazonaws.us-east-1.logs                                               |  available  |
++------------------------+-----------------------------------------------------------------------------+-------------+

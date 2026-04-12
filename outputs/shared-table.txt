@@ -1,0 +1,604 @@
+================================================
+SHARED RESOURCE DISCOVERY (SAFE TABLE FORMAT)
+Generated: Sunday 12 April 2026 06:53:08 PM IST
+================================================
+
+=== Load Balancers ===
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+|                                                               DescribeLoadBalancers                                                               |
++------------------------------------------------------------------------------+---------------------------------+------------------+---------------+
+|                                      DNS                                     |              Name               |     Scheme       |     Type      |
++------------------------------------------------------------------------------+---------------------------------+------------------+---------------+
+|  dev-events-prv-alb-215c0ccf4bf78a0a.elb.us-east-1.amazonaws.com             |  dev-events-prv-alb             |  internal        |  network      |
+|  dev-usea1-api-main-lb-29f39893eaf49725.elb.us-east-1.amazonaws.com          |  dev-usea1-api-main-lb          |  internal        |  network      |
+|  dev-usea1-dialog-main-lb-2a4a8370b7efff5a.elb.us-east-1.amazonaws.com       |  dev-usea1-dialog-main-lb       |  internal        |  network      |
+|  dev-events-pub-nlb-49abeb7d951fe651.elb.us-east-1.amazonaws.com             |  dev-events-pub-nlb             |  internet-facing |  network      |
+|  dev-webhook-4b28a24c084b1bd8.elb.us-east-1.amazonaws.com                    |  dev-webhook                    |  internal        |  network      |
+|  dev-admin-api-nlb-76b664c5e5fbdd27.elb.us-east-1.amazonaws.com              |  dev-admin-api-nlb              |  internal        |  network      |
+|  prd-usea1-logstash-nlb-main-7d3bbfb2390f8e3a.elb.us-east-1.amazonaws.com    |  prd-usea1-logstash-nlb-main    |  internet-facing |  network      |
+|  dev-usea1-storage-mux-prv-nlb-8bfc88170f329f4f.elb.us-east-1.amazonaws.com  |  dev-usea1-storage-mux-prv-nlb  |  internal        |  network      |
+|  dev-usea1-uploads-quic-main-lb-900eb58d2c91ce3d.elb.us-east-1.amazonaws.com |  dev-usea1-uploads-quic-main-lb |  internet-facing |  network      |
+|  dev-admin-api-prv-nlb-996bb3b163ec199b.elb.us-east-1.amazonaws.com          |  dev-admin-api-prv-nlb          |  internal        |  network      |
+|  internal-dev-usea1-providers-prv-alb-1325711861.us-east-1.elb.amazonaws.com |  dev-usea1-providers-prv-alb    |  internal        |  application  |
+|  internal-workflows-lb-314318861.us-east-1.elb.amazonaws.com                 |  workflows-lb                   |  internal        |  application  |
+|  dev-taskrt-ecs-pub-alb-52158391.us-east-1.elb.amazonaws.com                 |  dev-taskrt-ecs-pub-alb         |  internet-facing |  application  |
+|  internal-dev-usea1-devportal-main-lb-1649386775.us-east-1.elb.amazonaws.com |  dev-usea1-devportal-main-lb    |  internal        |  application  |
+|  dev-main-alb-1556151236.us-east-1.elb.amazonaws.com                         |  dev-main-alb                   |  internet-facing |  application  |
++------------------------------------------------------------------------------+---------------------------------+------------------+---------------+
+
+=== Target Groups ===
+-----------------------------------------------------------------------------------
+|                              DescribeTargetGroups                               |
++-----------------------------------+-------+-----------+-------------------------+
+|               Name                | Port  | Protocol  |           VPC           |
++-----------------------------------+-------+-----------+-------------------------+
+|  dev-admin-api                    |  80   |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  dev-admin-api-alb-tg             |  443  |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  dev-admin-api-prv-443            |  80   |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  dev-admin-api-tg                 |  443  |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-api-main-80-0                |  80   |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  dev-api-main-88-1                |  80   |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  dev-api-main-89-2                |  80   |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  dev-api-tg                       |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-api-usea1-0                  |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-converse-secondary-prv-443   |  8000 |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  dev-corsair-corsair              |  4000 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-default-pub-443              |  80   |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  dev-default-pub-80               |  80   |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  dev-devportal-main               |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-dialog-main-80-0             |  80   |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  dev-dialog-main-public-443-0     |  80   |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  dev-events-prv-alb               |  80   |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  dev-events-pub-443               |  80   |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  dev-feature-flag-rg              |  8000 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-geoproxy-main                |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-main-face-detection          |  None |  None     |  None                   |
+|  dev-main-providers-transform     |  None |  None     |  None                   |
+|  dev-main-qrcode-provider         |  None |  None     |  None                   |
+|  dev-main-smart-crop              |  None |  None     |  None                   |
+|  dev-pclear-tg                    |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-provider-docs                |  8892 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-antivirus          |  8892 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-chrome             |  8892 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-cloudconvert       |  8892 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-document-detection |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-enhance-ecs        |  8892 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-ffmpeg             |  8892 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-gif                |  8892 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-libpostal          |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-manager            |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-metadata           |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-ocr                |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-pclear             |  8892 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-pdf                |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-screenshot         |  8892 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-video              |  8892 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-providers-zip                |  8892 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-taskrt-ecs-pub-443           |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-uploads-quic-main-443-0      |  80   |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  dev-uploads-quic-main-444-1      |  8081 |  UDP      |  vpc-09b40973c8d54bfd4  |
+|  dev-usea1-cloudrouter-pub-alb    |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-usea1-storage-mux-80         |  8090 |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  dev-usea1-taskrt-ecs-prv-443     |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  dev-webhook                      |  9000 |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  dev-webhooks-prv-443             |  80   |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  development-admin-api-alb-tg     |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  development-admin-api-nlb-tg     |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  ecs-appetyte-api-development     |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  ecs-face-detection-development   |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  ecs-intelligence-development     |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  ecs-prov-preview-development     |  8892 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  ecs-provid-minify-development    |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  ecs-provid-ocr-development       |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  ecs-provid-requests-development  |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  ecs-target-group                 |  8000 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  k8s-kubesyst-ingressn-9defaa8a89 |  1    |  HTTP     |  vpc-0a58ae586ddb91824  |
+|  k8s-kubesyst-ingressn-f05fb86b44 |  1    |  HTTP     |  vpc-0a58ae586ddb91824  |
+|  lambda-655EAZqNNj3xNtJaupd2      |  None |  None     |  None                   |
+|  lambda-BfIOB7gQSol6mwOSK8FD      |  None |  None     |  None                   |
+|  lambda-Y6V2pFfl8qyhGhz3net2      |  None |  None     |  None                   |
+|  lambda-hiSzpbSZ9d8ax8N9pMtA      |  None |  None     |  None                   |
+|  lambda-ikyIurcfTgR1ouLJYgdn      |  None |  None     |  None                   |
+|  lambda-wDwSksz2FcDS7FCfMst1      |  None |  None     |  None                   |
+|  lambda-xREEe6SZBduQO2taYDXp      |  None |  None     |  None                   |
+|  prd-usea1-logstash-tcp-main      |  5044 |  TCP      |  vpc-09b40973c8d54bfd4  |
+|  prod-usea1-tg                    |  8000 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  providers-manager-development    |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  staging-admin-api-nlb-tg         |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  tg-Elasticsearch                 |  9200 |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  webhooks-development             |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
+|  workflows-api-development        |  80   |  HTTP     |  vpc-09b40973c8d54bfd4  |
++-----------------------------------+-------+-----------+-------------------------+
+
+=== ALB LISTENERS ===
+----------------------
+|  DescribeListeners |
++-------+------------+
+| Port  | Protocol   |
++-------+------------+
+|  80   |  TCP       |
++-------+------------+
+----------------------
+|  DescribeListeners |
++-------+------------+
+| Port  | Protocol   |
++-------+------------+
+|  443  |  TLS       |
+|  89   |  TCP       |
+|  80   |  TCP       |
++-------+------------+
+----------------------
+|  DescribeListeners |
++-------+------------+
+| Port  | Protocol   |
++-------+------------+
+|  80   |  TCP       |
++-------+------------+
+----------------------
+|  DescribeListeners |
++-------+------------+
+| Port  | Protocol   |
++-------+------------+
+|  443  |  TLS       |
++-------+------------+
+----------------------
+|  DescribeListeners |
++-------+------------+
+| Port  | Protocol   |
++-------+------------+
+|  443  |  TLS       |
++-------+------------+
+----------------------
+|  DescribeListeners |
++-------+------------+
+| Port  | Protocol   |
++-------+------------+
+|  443  |  TLS       |
++-------+------------+
+----------------------
+|  DescribeListeners |
++-------+------------+
+| Port  | Protocol   |
++-------+------------+
+|  5044 |  TCP       |
++-------+------------+
+----------------------
+|  DescribeListeners |
++-------+------------+
+| Port  | Protocol   |
++-------+------------+
+|  80   |  TCP       |
++-------+------------+
+----------------------
+|  DescribeListeners |
++-------+------------+
+| Port  | Protocol   |
++-------+------------+
+|  443  |  TLS       |
++-------+------------+
+----------------------
+|  DescribeListeners |
++-------+------------+
+| Port  | Protocol   |
++-------+------------+
+|  443  |  TLS       |
++-------+------------+
+----------------------
+|  DescribeListeners |
++-------+------------+
+| Port  | Protocol   |
++-------+------------+
+|  80   |  HTTP      |
++-------+------------+
+----------------------
+|  DescribeListeners |
++-------+------------+
+| Port  | Protocol   |
++-------+------------+
+|  80   |  HTTP      |
++-------+------------+
+----------------------
+|  DescribeListeners |
++-------+------------+
+| Port  | Protocol   |
++-------+------------+
+|  443  |  HTTPS     |
++-------+------------+
+----------------------
+|  DescribeListeners |
++-------+------------+
+| Port  | Protocol   |
++-------+------------+
+|  443  |  HTTPS     |
++-------+------------+
+----------------------
+|  DescribeListeners |
++-------+------------+
+| Port  | Protocol   |
++-------+------------+
+|  443  |  HTTPS     |
++-------+------------+
+
+=== IAM Roles (Project Only) ===
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|                                                                                                          ListRoles                                                                                                         |
++-------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------+
+|                                                                          ARN                                                                          |                               Name                                 |
++-------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------+
+|  arn:aws:iam::343536181245:role/service-role/AccessAnalyzerMonitorServiceRole_DNO4GCYQPC                                                              |  AccessAnalyzerMonitorServiceRole_DNO4GCYQPC                       |
+|  arn:aws:iam::343536181245:role/release/AmazonEKSClusterAutoscalerRole-g42c10z                                                                        |  AmazonEKSClusterAutoscalerRole-g42c10z                            |
+|  arn:aws:iam::343536181245:role/release/AmazonEKSLBCRole-g42c10z                                                                                      |  AmazonEKSLBCRole-g42c10z                                          |
+|  arn:aws:iam::343536181245:role/release/AmazonRoute53ExtDNSRole-g42c10z                                                                               |  AmazonRoute53ExtDNSRole-g42c10z                                   |
+|  arn:aws:iam::343536181245:role/AmazonSSMRoleForInstancesQuickSetup                                                                                   |  AmazonSSMRoleForInstancesQuickSetup                               |
+|  arn:aws:iam::343536181245:role/service-role/Amazon_EventBridge_Scheduler_LAMBDA_2adf01e487                                                           |  Amazon_EventBridge_Scheduler_LAMBDA_2adf01e487                    |
+|  arn:aws:iam::343536181245:role/service-role/ApplicationAutoScalingForAmazonAppStreamAccess                                                           |  ApplicationAutoScalingForAmazonAppStreamAccess                    |
+|  arn:aws:iam::343536181245:role/ArcForServer                                                                                                          |  ArcForServer                                                      |
+|  arn:aws:iam::343536181245:role/AssetManagement                                                                                                       |  AssetManagement                                                   |
+|  arn:aws:iam::343536181245:role/aws-ec2-spot-fleet-tagging-role                                                                                       |  aws-ec2-spot-fleet-tagging-role                                   |
+|  arn:aws:iam::343536181245:role/AWS-QuickSetup-AutomationRole-V2-us-east-1-33mgp                                                                      |  AWS-QuickSetup-AutomationRole-V2-us-east-1-33mgp                  |
+|  arn:aws:iam::343536181245:role/AWS-QuickSetup-BaselineOverrides-LambdaRole-V2-33mgp                                                                  |  AWS-QuickSetup-BaselineOverrides-LambdaRole-V2-33mgp              |
+|  arn:aws:iam::343536181245:role/AWS-QuickSetup-EnableExplorer-V2-us-east-1-33mgp                                                                      |  AWS-QuickSetup-EnableExplorer-V2-us-east-1-33mgp                  |
+|  arn:aws:iam::343536181245:role/AWS-QuickSetup-PatchPolicy-LocalAdministrationRole                                                                    |  AWS-QuickSetup-PatchPolicy-LocalAdministrationRole                |
+|  arn:aws:iam::343536181245:role/AWS-QuickSetup-PatchPolicy-LocalExecutionRole                                                                         |  AWS-QuickSetup-PatchPolicy-LocalExecutionRole                     |
+|  arn:aws:iam::343536181245:role/AWS-QuickSetup-PatchPolicy-TagDelete-V2-us-east-1-33mgp                                                               |  AWS-QuickSetup-PatchPolicy-TagDelete-V2-us-east-1-33mgp           |
+|  arn:aws:iam::343536181245:role/AWS-QuickSetup-Remediation-AutomationRol-V2-33mgp                                                                     |  AWS-QuickSetup-Remediation-AutomationRol-V2-33mgp                 |
+|  arn:aws:iam::343536181245:role/AWS-QuickSetup-SSM-DefaultEC2MgmtRole-us-east-1                                                                       |  AWS-QuickSetup-SSM-DefaultEC2MgmtRole-us-east-1                   |
+|  arn:aws:iam::343536181245:role/AWS-QuickSetup-SSM-EnableAREX-sccey                                                                                   |  AWS-QuickSetup-SSM-EnableAREX-sccey                               |
+|  arn:aws:iam::343536181245:role/AWS-QuickSetup-SSM-EnableDHMC-sccey                                                                                   |  AWS-QuickSetup-SSM-EnableDHMC-sccey                               |
+|  arn:aws:iam::343536181245:role/AWS-QuickSetup-SSM-EnableExplorer-sccey                                                                               |  AWS-QuickSetup-SSM-EnableExplorer-sccey                           |
+|  arn:aws:iam::343536181245:role/AWS-QuickSetup-SSM-LifecycleManagement-LA-us-east-1                                                                   |  AWS-QuickSetup-SSM-LifecycleManagement-LA-us-east-1               |
+|  arn:aws:iam::343536181245:role/AWS-QuickSetup-SSM-LocalAdministrationRole                                                                            |  AWS-QuickSetup-SSM-LocalAdministrationRole                        |
+|  arn:aws:iam::343536181245:role/AWS-QuickSetup-SSM-LocalExecutionRole                                                                                 |  AWS-QuickSetup-SSM-LocalExecutionRole                             |
+|  arn:aws:iam::343536181245:role/AWS-QuickSetup-SSM-ManageResources-LA-us-east-1                                                                       |  AWS-QuickSetup-SSM-ManageResources-LA-us-east-1                   |
+|  arn:aws:iam::343536181245:role/AWS-SSM-DiagnosisAdminRole-343536181245-us-east-1                                                                     |  AWS-SSM-DiagnosisAdminRole-343536181245-us-east-1                 |
+|  arn:aws:iam::343536181245:role/AWS-SSM-DiagnosisExecutionRole-343536181245-us-east-1                                                                 |  AWS-SSM-DiagnosisExecutionRole-343536181245-us-east-1             |
+|  arn:aws:iam::343536181245:role/AWS-SSM-RemediationAdminRole-343536181245-us-east-1                                                                   |  AWS-SSM-RemediationAdminRole-343536181245-us-east-1               |
+|  arn:aws:iam::343536181245:role/AWS-SSM-RemediationExecutionRole-343536181245-us-east-1                                                               |  AWS-SSM-RemediationExecutionRole-343536181245-us-east-1           |
+|  arn:aws:iam::343536181245:role/service-role/AWS-SystemsManager-PatchSummaryExportRole                                                                |  AWS-SystemsManager-PatchSummaryExportRole                         |
+|  arn:aws:iam::343536181245:role/AWSCloudFormationStackSetAdministrationRole                                                                           |  AWSCloudFormationStackSetAdministrationRole                       |
+|  arn:aws:iam::343536181245:role/AWSCloudFormationStackSetExecutionRole                                                                                |  AWSCloudFormationStackSetExecutionRole                            |
+|  arn:aws:iam::343536181245:role/AWSConfig                                                                                                             |  AWSConfig                                                         |
+|  arn:aws:iam::343536181245:role/aws-service-role/access-analyzer.amazonaws.com/AWSServiceRoleForAccessAnalyzer                                        |  AWSServiceRoleForAccessAnalyzer                                   |
+|  arn:aws:iam::343536181245:role/aws-service-role/eks.amazonaws.com/AWSServiceRoleForAmazonEKS                                                         |  AWSServiceRoleForAmazonEKS                                        |
+|  arn:aws:iam::343536181245:role/aws-service-role/eks-nodegroup.amazonaws.com/AWSServiceRoleForAmazonEKSNodegroup                                      |  AWSServiceRoleForAmazonEKSNodegroup                               |
+|  arn:aws:iam::343536181245:role/aws-service-role/elasticfilesystem.amazonaws.com/AWSServiceRoleForAmazonElasticFileSystem                             |  AWSServiceRoleForAmazonElasticFileSystem                          |
+|  arn:aws:iam::343536181245:role/aws-service-role/mq.amazonaws.com/AWSServiceRoleForAmazonMQ                                                           |  AWSServiceRoleForAmazonMQ                                         |
+|  arn:aws:iam::343536181245:role/aws-service-role/ssm.amazonaws.com/AWSServiceRoleForAmazonSSM                                                         |  AWSServiceRoleForAmazonSSM                                        |
+|  arn:aws:iam::343536181245:role/aws-service-role/dynamodb.application-autoscaling.amazonaws.com/AWSServiceRoleForApplicationAutoScaling_DynamoDBTable |  AWSServiceRoleForApplicationAutoScaling_DynamoDBTable             |
+|  arn:aws:iam::343536181245:role/aws-service-role/ecs.application-autoscaling.amazonaws.com/AWSServiceRoleForApplicationAutoScaling_ECSService         |  AWSServiceRoleForApplicationAutoScaling_ECSService                |
+|  arn:aws:iam::343536181245:role/aws-service-role/autoscaling.amazonaws.com/AWSServiceRoleForAutoScaling                                               |  AWSServiceRoleForAutoScaling                                      |
+|  arn:aws:iam::343536181245:role/aws-service-role/management.chatbot.amazonaws.com/AWSServiceRoleForAWSChatbot                                         |  AWSServiceRoleForAWSChatbot                                       |
+|  arn:aws:iam::343536181245:role/aws-service-role/backup.amazonaws.com/AWSServiceRoleForBackup                                                         |  AWSServiceRoleForBackup                                           |
+|  arn:aws:iam::343536181245:role/aws-service-role/member.org.stacksets.cloudformation.amazonaws.com/AWSServiceRoleForCloudFormationStackSetsOrgMember  |  AWSServiceRoleForCloudFormationStackSetsOrgMember                 |
+|  arn:aws:iam::343536181245:role/aws-service-role/logger.cloudfront.amazonaws.com/AWSServiceRoleForCloudFrontLogger                                    |  AWSServiceRoleForCloudFrontLogger                                 |
+|  arn:aws:iam::343536181245:role/aws-service-role/cost-optimization-hub.bcm.amazonaws.com/AWSServiceRoleForCostOptimizationHub                         |  AWSServiceRoleForCostOptimizationHub                              |
+|  arn:aws:iam::343536181245:role/aws-service-role/datasync.amazonaws.com/AWSServiceRoleForDataSync                                                     |  AWSServiceRoleForDataSync                                         |
+|  arn:aws:iam::343536181245:role/aws-service-role/replication.dynamodb.amazonaws.com/AWSServiceRoleForDynamoDBReplication                              |  AWSServiceRoleForDynamoDBReplication                              |
+|  arn:aws:iam::343536181245:role/aws-service-role/spot.amazonaws.com/AWSServiceRoleForEC2Spot                                                          |  AWSServiceRoleForEC2Spot                                          |
+|  arn:aws:iam::343536181245:role/aws-service-role/spotfleet.amazonaws.com/AWSServiceRoleForEC2SpotFleet                                                |  AWSServiceRoleForEC2SpotFleet                                     |
+|  arn:aws:iam::343536181245:role/aws-service-role/replication.ecr.amazonaws.com/AWSServiceRoleForECRReplication                                        |  AWSServiceRoleForECRReplication                                   |
+|  arn:aws:iam::343536181245:role/aws-service-role/ecs.amazonaws.com/AWSServiceRoleForECS                                                               |  AWSServiceRoleForECS                                              |
+|  arn:aws:iam::343536181245:role/aws-service-role/elasticache.amazonaws.com/AWSServiceRoleForElastiCache                                               |  AWSServiceRoleForElastiCache                                      |
+|  arn:aws:iam::343536181245:role/aws-service-role/elasticloadbalancing.amazonaws.com/AWSServiceRoleForElasticLoadBalancing                             |  AWSServiceRoleForElasticLoadBalancing                             |
+|  arn:aws:iam::343536181245:role/aws-service-role/fms.amazonaws.com/AWSServiceRoleForFMS                                                               |  AWSServiceRoleForFMS                                              |
+|  arn:aws:iam::343536181245:role/aws-service-role/globalaccelerator.amazonaws.com/AWSServiceRoleForGlobalAccelerator                                   |  AWSServiceRoleForGlobalAccelerator                                |
+|  arn:aws:iam::343536181245:role/aws-service-role/kafka.amazonaws.com/AWSServiceRoleForKafka                                                           |  AWSServiceRoleForKafka                                            |
+|  arn:aws:iam::343536181245:role/aws-service-role/replicator.lambda.amazonaws.com/AWSServiceRoleForLambdaReplicator                                    |  AWSServiceRoleForLambdaReplicator                                 |
+|  arn:aws:iam::343536181245:role/aws-service-role/organizations.amazonaws.com/AWSServiceRoleForOrganizations                                           |  AWSServiceRoleForOrganizations                                    |
+|  arn:aws:iam::343536181245:role/aws-service-role/rds.amazonaws.com/AWSServiceRoleForRDS                                                               |  AWSServiceRoleForRDS                                              |
+|  arn:aws:iam::343536181245:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer                                  |  AWSServiceRoleForResourceExplorer                                 |
+|  arn:aws:iam::343536181245:role/aws-service-role/ssm-quicksetup.amazonaws.com/AWSServiceRoleForSSMQuickSetup                                          |  AWSServiceRoleForSSMQuickSetup                                    |
+|  arn:aws:iam::343536181245:role/aws-service-role/sso.amazonaws.com/AWSServiceRoleForSSO                                                               |  AWSServiceRoleForSSO                                              |
+|  arn:aws:iam::343536181245:role/aws-service-role/support.amazonaws.com/AWSServiceRoleForSupport                                                       |  AWSServiceRoleForSupport                                          |
+|  arn:aws:iam::343536181245:role/aws-service-role/trustedadvisor.amazonaws.com/AWSServiceRoleForTrustedAdvisor                                         |  AWSServiceRoleForTrustedAdvisor                                   |
+|  arn:aws:iam::343536181245:role/AzureArcForServerSSM                                                                                                  |  AzureArcForServerSSM                                              |
+|  arn:aws:iam::343536181245:role/AzureStorageDataManagement                                                                                            |  AzureStorageDataManagement                                        |
+|  arn:aws:iam::343536181245:role/service-role/bkwi-test-role-pv1n97uu                                                                                  |  bkwi-test-role-pv1n97uu                                           |
+|  arn:aws:iam::343536181245:role/CloudHealth-Role                                                                                                      |  CloudHealth-Role                                                  |
+|  arn:aws:iam::343536181245:role/cloudyali-cur-access-report-CrossAccountIamRole-yM2TMgySF7jr                                                          |  cloudyali-cur-access-report-CrossAccountIamRole-yM2TMgySF7jr      |
+|  arn:aws:iam::343536181245:role/CloudYali-ReadOnly-AccessRole-3AiD-CrossAccountRole-dixlxLBZh8du                                                      |  CloudYali-ReadOnly-AccessRole-3AiD-CrossAccountRole-dixlxLBZh8du  |
+|  arn:aws:iam::343536181245:role/service-role/codebuild-maciek-test-service-role                                                                       |  codebuild-maciek-test-service-role                                |
+|  arn:aws:iam::343536181245:role/delete-files                                                                                                          |  delete-files                                                      |
+|  arn:aws:iam::343536181245:role/delete-files2                                                                                                         |  delete-files2                                                     |
+|  arn:aws:iam::343536181245:role/dev-api-async-delete-lambda-execution-role                                                                            |  dev-api-async-delete-lambda-execution-role                        |
+|  arn:aws:iam::343536181245:role/dev-api-internal-storage-lambda-execution-role                                                                        |  dev-api-internal-storage-lambda-execution-role                    |
+|  arn:aws:iam::343536181245:role/dev-api-main-iam-role                                                                                                 |  dev-api-main-iam-role                                             |
+|  arn:aws:iam::343536181245:role/dev-converse-main-iam-role                                                                                            |  dev-converse-main-iam-role                                        |
+|  arn:aws:iam::343536181245:role/dev-face-detection-lambda-execution-role                                                                              |  dev-face-detection-lambda-execution-role                          |
+|  arn:aws:iam::343536181245:role/dev-global-SSMExecute-iam-role                                                                                        |  dev-global-SSMExecute-iam-role                                    |
+|  arn:aws:iam::343536181245:role/dev-jenkins-worker-assumeAdmin-iam-role                                                                               |  dev-jenkins-worker-assumeAdmin-iam-role                           |
+|  arn:aws:iam::343536181245:role/dev-lacework-config-iam-role                                                                                          |  dev-lacework-config-iam-role                                      |
+|  arn:aws:iam::343536181245:role/dev-lacework-ecr-iam-role                                                                                             |  dev-lacework-ecr-iam-role                                         |
+|  arn:aws:iam::343536181245:role/dev-lacework-ReadCloudTrail-iam-role                                                                                  |  dev-lacework-ReadCloudTrail-iam-role                              |
+|  arn:aws:iam::343536181245:role/dev-providers-transform-lambda-execution-role                                                                         |  dev-providers-transform-lambda-execution-role                     |
+|  arn:aws:iam::343536181245:role/dev-qrcode-provider-lambda-execution-role                                                                             |  dev-qrcode-provider-lambda-execution-role                         |
+|  arn:aws:iam::343536181245:role/dev-smart-crop-lambda-execution-role                                                                                  |  dev-smart-crop-lambda-execution-role                              |
+|  arn:aws:iam::343536181245:role/dev-storage-mux-storage-mux-delobj-EventbridgeRunTask-iam-role                                                        |  dev-storage-mux-storage-mux-delobj-EventbridgeRunTask-iam-role    |
+|  arn:aws:iam::343536181245:role/dev-taskrouter-nginx-log-sender-EventbridgeRunTask-iam-role                                                           |  dev-taskrouter-nginx-log-sender-EventbridgeRunTask-iam-role       |
+|  arn:aws:iam::343536181245:role/dev-usea1-cloudrouter-ECSExecutionTaskRole-iam-role                                                                   |  dev-usea1-cloudrouter-ECSExecutionTaskRole-iam-role               |
+|  arn:aws:iam::343536181245:role/dev-usea1-cloudrouter-ECSTaskRole-iam-role                                                                            |  dev-usea1-cloudrouter-ECSTaskRole-iam-role                        |
+|  arn:aws:iam::343536181245:role/dev-usea1-corsair-ECSExecutionTaskRole-iam-role                                                                       |  dev-usea1-corsair-ECSExecutionTaskRole-iam-role                   |
+|  arn:aws:iam::343536181245:role/dev-usea1-corsair-ECSTaskRole-iam-role                                                                                |  dev-usea1-corsair-ECSTaskRole-iam-role                            |
+|  arn:aws:iam::343536181245:role/dev-usea1-devportal-main-ECSExecutionTaskRole-iam-role                                                                |  dev-usea1-devportal-main-ECSExecutionTaskRole-iam-role            |
+|  arn:aws:iam::343536181245:role/dev-usea1-devportal-main-ECSTaskRole-iam-role                                                                         |  dev-usea1-devportal-main-ECSTaskRole-iam-role                     |
+|  arn:aws:iam::343536181245:role/dev-usea1-providers-ECSExecutionTaskRole-iam-role                                                                     |  dev-usea1-providers-ECSExecutionTaskRole-iam-role                 |
+|  arn:aws:iam::343536181245:role/dev-usea1-providers-ECSTaskRole-iam-role                                                                              |  dev-usea1-providers-ECSTaskRole-iam-role                          |
+|  arn:aws:iam::343536181245:role/dev-usea1-storage-mux-ECSExecutionTaskRole-iam-role                                                                   |  dev-usea1-storage-mux-ECSExecutionTaskRole-iam-role               |
+|  arn:aws:iam::343536181245:role/dev-usea1-storage-mux-ECSTaskRole-iam-role                                                                            |  dev-usea1-storage-mux-ECSTaskRole-iam-role                        |
+|  arn:aws:iam::343536181245:role/dev-usea1-taskrouter-ECSExecutionTaskRole-iam-role                                                                    |  dev-usea1-taskrouter-ECSExecutionTaskRole-iam-role                |
+|  arn:aws:iam::343536181245:role/dev-usea1-taskrouter-ECSTaskRole-iam-role                                                                             |  dev-usea1-taskrouter-ECSTaskRole-iam-role                         |
+|  arn:aws:iam::343536181245:role/dev-usea1-uploads-ECSExecutionTaskRole-iam-role                                                                       |  dev-usea1-uploads-ECSExecutionTaskRole-iam-role                   |
+|  arn:aws:iam::343536181245:role/dev-usea1-uploads-ECSTaskRole-iam-role                                                                                |  dev-usea1-uploads-ECSTaskRole-iam-role                            |
+|  arn:aws:iam::343536181245:role/dev-usea1-uploads-quic-main-ecsTaskRole                                                                               |  dev-usea1-uploads-quic-main-ecsTaskRole                           |
+|  arn:aws:iam::343536181245:role/development-api-async-delete-lambda-cb-role                                                                           |  development-api-async-delete-lambda-cb-role                       |
+|  arn:aws:iam::343536181245:role/development-api-async-delete-lambda-cd-role                                                                           |  development-api-async-delete-lambda-cd-role                       |
+|  arn:aws:iam::343536181245:role/development-api-internal-storage-lambda-cb-role                                                                       |  development-api-internal-storage-lambda-cb-role                   |
+|  arn:aws:iam::343536181245:role/development-api-internal-storage-lambda-cd-role                                                                       |  development-api-internal-storage-lambda-cd-role                   |
+|  arn:aws:iam::343536181245:role/development-codedeploy-lambda                                                                                         |  development-codedeploy-lambda                                     |
+|  arn:aws:iam::343536181245:role/development-face-detection-lambda-cb-role                                                                             |  development-face-detection-lambda-cb-role                         |
+|  arn:aws:iam::343536181245:role/development-face-detection-lambda-cd-role                                                                             |  development-face-detection-lambda-cd-role                         |
+|  arn:aws:iam::343536181245:role/development-providers-transform-lambda-cb-role                                                                        |  development-providers-transform-lambda-cb-role                    |
+|  arn:aws:iam::343536181245:role/development-providers-transform-lambda-cd-role                                                                        |  development-providers-transform-lambda-cd-role                    |
+|  arn:aws:iam::343536181245:role/development-qrcode-provider-lambda-cb-role                                                                            |  development-qrcode-provider-lambda-cb-role                        |
+|  arn:aws:iam::343536181245:role/development-qrcode-provider-lambda-cd-role                                                                            |  development-qrcode-provider-lambda-cd-role                        |
+|  arn:aws:iam::343536181245:role/development-smart-crop-lambda-cb-role                                                                                 |  development-smart-crop-lambda-cb-role                             |
+|  arn:aws:iam::343536181245:role/development-smart-crop-lambda-cd-role                                                                                 |  development-smart-crop-lambda-cd-role                             |
+|  arn:aws:iam::343536181245:role/development-usea1-cp-main-ecsTaskExecutionRole                                                                        |  development-usea1-cp-main-ecsTaskExecutionRole                    |
+|  arn:aws:iam::343536181245:role/development-usea1-providers-main-ecsTaskExecutionRole                                                                 |  development-usea1-providers-main-ecsTaskExecutionRole             |
+|  arn:aws:iam::343536181245:role/development-usea1-storage-mux-main-ecsTaskExecutionRole                                                               |  development-usea1-storage-mux-main-ecsTaskExecutionRole           |
+|  arn:aws:iam::343536181245:role/development-usea1-storage-mux-main-ecsTaskRole                                                                        |  development-usea1-storage-mux-main-ecsTaskRole                    |
+|  arn:aws:iam::343536181245:role/DevelopmentAdmin                                                                                                      |  DevelopmentAdmin                                                  |
+|  arn:aws:iam::343536181245:role/DevelopmentAlpha                                                                                                      |  DevelopmentAlpha                                                  |
+|  arn:aws:iam::343536181245:role/DevelopmentAudit                                                                                                      |  DevelopmentAudit                                                  |
+|  arn:aws:iam::343536181245:role/DevelopmentBravo                                                                                                      |  DevelopmentBravo                                                  |
+|  arn:aws:iam::343536181245:role/DevelopmentBravoAssume                                                                                                |  DevelopmentBravoAssume                                            |
+|  arn:aws:iam::343536181245:role/DevelopmentCharlie                                                                                                    |  DevelopmentCharlie                                                |
+|  arn:aws:iam::343536181245:role/DevelopmentDLMLifecycleRole                                                                                           |  DevelopmentDLMLifecycleRole                                       |
+|  arn:aws:iam::343536181245:role/DevelopmentGrafanaCrossAccountRole                                                                                    |  DevelopmentGrafanaCrossAccountRole                                |
+|  arn:aws:iam::343536181245:role/DevelopmentLambdaDevOpsCleanupEbsVolumesRole                                                                          |  DevelopmentLambdaDevOpsCleanupEbsVolumesRole                      |
+|  arn:aws:iam::343536181245:role/DevelopmentLambdaDevOpsResourcesJanitorRole                                                                           |  DevelopmentLambdaDevOpsResourcesJanitorRole                       |
+|  arn:aws:iam::343536181245:role/DevelopmentQA                                                                                                         |  DevelopmentQA                                                     |
+|  arn:aws:iam::343536181245:role/DevelopmentS3admin                                                                                                    |  DevelopmentS3admin                                                |
+|  arn:aws:iam::343536181245:role/DevPortal-ECSExecutionRole-b6NFSNvqyq0G                                                                               |  DevPortal-ECSExecutionRole-b6NFSNvqyq0G                           |
+|  arn:aws:iam::343536181245:role/DevPortal-ECSTaskRole-p52rmeccX8nE                                                                                    |  DevPortal-ECSTaskRole-p52rmeccX8nE                                |
+|  arn:aws:iam::343536181245:role/dms-access-for-endpoint                                                                                               |  dms-access-for-endpoint                                           |
+|  arn:aws:iam::343536181245:role/dms-cloudwatch-logs-role                                                                                              |  dms-cloudwatch-logs-role                                          |
+|  arn:aws:iam::343536181245:role/dms-vpc-role                                                                                                          |  dms-vpc-role                                                      |
+|  arn:aws:iam::343536181245:role/ecr-image-scan-slack-lambda-role                                                                                      |  ecr-image-scan-slack-lambda-role                                  |
+|  arn:aws:iam::343536181245:role/ecsAutoscaleRole                                                                                                      |  ecsAutoscaleRole                                                  |
+|  arn:aws:iam::343536181245:role/ecsExternalInstanceRole                                                                                               |  ecsExternalInstanceRole                                           |
+|  arn:aws:iam::343536181245:role/ecsInstanceRole                                                                                                       |  ecsInstanceRole                                                   |
+|  arn:aws:iam::343536181245:role/ecsSpotFleetRole                                                                                                      |  ecsSpotFleetRole                                                  |
+|  arn:aws:iam::343536181245:role/ecsTaskExecutionRole                                                                                                  |  ecsTaskExecutionRole                                              |
+|  arn:aws:iam::343536181245:role/EventForwardingToCloudYali-CloudYaliSecurityRules                                                                     |  EventForwardingToCloudYali-CloudYaliSecurityRules                 |
+|  arn:aws:iam::343536181245:role/service-role/face-heif-test-role-j4m5a9pe                                                                             |  face-heif-test-role-j4m5a9pe                                      |
+|  arn:aws:iam::343536181245:role/service-role/face-heif-test-role-jqr6rlwx                                                                             |  face-heif-test-role-jqr6rlwx                                      |
+|  arn:aws:iam::343536181245:role/FeatureSwitch-ecsTaskExecutionRole                                                                                    |  FeatureSwitch-ecsTaskExecutionRole                                |
+|  arn:aws:iam::343536181245:role/FeatureSwitch-ecsTaskExecutionRole-test                                                                               |  FeatureSwitch-ecsTaskExecutionRole-test                           |
+|  arn:aws:iam::343536181245:role/FilestackAWSServiceRoleForECSWorkflows                                                                                |  FilestackAWSServiceRoleForECSWorkflows                            |
+|  arn:aws:iam::343536181245:role/service-role/Finding_All_Stopped_Instances_In_All_regions-role-9c2agau0                                               |  Finding_All_Stopped_Instances_In_All_regions-role-9c2agau0        |
+|  arn:aws:iam::343536181245:role/service-role/Finding_Inactive_users_in_IAM_users_Access_Keys_18-role-5sc199ek                                         |  Finding_Inactive_users_in_IAM_users_Access_Keys_18-role-5sc199ek  |
+|  arn:aws:iam::343536181245:role/service-role/github-wh-jenkins-proxy-role-kqjgy8xp                                                                    |  github-wh-jenkins-proxy-role-kqjgy8xp                             |
+|  arn:aws:iam::343536181245:role/release/iam_for_lambdaedge                                                                                            |  iam_for_lambdaedge                                                |
+|  arn:aws:iam::343536181245:role/release/iam_for_statics3bucket                                                                                        |  iam_for_statics3bucket                                            |
+|  arn:aws:iam::343536181245:role/jarek-test-role                                                                                                       |  jarek-test-role                                                   |
+|  arn:aws:iam::343536181245:role/lambda-jenkins-proxy-role                                                                                             |  lambda-jenkins-proxy-role                                         |
+|  arn:aws:iam::343536181245:role/lambda-snapshot-report-role                                                                                           |  lambda-snapshot-report-role                                       |
+|  arn:aws:iam::343536181245:role/service-role/MackoTest-role-e0e0304s                                                                                  |  MackoTest-role-e0e0304s                                           |
+|  arn:aws:iam::343536181245:role/service-role/ocr-test-role-bf04nrp5                                                                                   |  ocr-test-role-bf04nrp5                                            |
+|  arn:aws:iam::343536181245:role/service-role/ocr-test-role-hoo3bubz                                                                                   |  ocr-test-role-hoo3bubz                                            |
+|  arn:aws:iam::343536181245:role/prd-usea1-dam-ecsTaskExecutionRole                                                                                    |  prd-usea1-dam-ecsTaskExecutionRole                                |
+|  arn:aws:iam::343536181245:role/prd-usea1-ecs-task-execution-role                                                                                     |  prd-usea1-ecs-task-execution-role                                 |
+|  arn:aws:iam::343536181245:role/ProsperOps                                                                                                            |  ProsperOps                                                        |
+|  arn:aws:iam::343536181245:role/providers-transform-lambda-role                                                                                       |  providers-transform-lambda-role                                   |
+|  arn:aws:iam::343536181245:role/service-role/providers-transform-role-qgd13z6h                                                                        |  providers-transform-role-qgd13z6h                                 |
+|  arn:aws:iam::343536181245:role/quarantine-api                                                                                                        |  quarantine-api                                                    |
+|  arn:aws:iam::343536181245:role/Rackspace                                                                                                             |  Rackspace                                                         |
+|  arn:aws:iam::343536181245:role/rackspace-dispatcher                                                                                                  |  rackspace-dispatcher                                              |
+|  arn:aws:iam::343536181245:role/rds-monitoring-role                                                                                                   |  rds-monitoring-role                                               |
+|  arn:aws:iam::343536181245:role/ReadOnlyResources                                                                                                     |  ReadOnlyResources                                                 |
+|  arn:aws:iam::343536181245:role/release/release-demo-cluster-g42c10z-static-builds-upload                                                             |  release-demo-cluster-g42c10z-static-builds-upload                 |
+|  arn:aws:iam::343536181245:role/release/release-integration-ConsoleRole-qOJq2Qne8iu7                                                                  |  release-integration-ConsoleRole-qOJq2Qne8iu7                      |
+|  arn:aws:iam::343536181245:role/release/release-integration-NotifierHandlerRole-f1nnx87GyPrr                                                          |  release-integration-NotifierHandlerRole-f1nnx87GyPrr              |
+|  arn:aws:iam::343536181245:role/S3-Migration-DataSync-Role                                                                                            |  S3-Migration-DataSync-Role                                        |
+|  arn:aws:iam::343536181245:role/S3MigrationRole                                                                                                       |  S3MigrationRole                                                   |
+|  arn:aws:iam::343536181245:role/service-role/security-plugin-backend-role-t4la7amy                                                                    |  security-plugin-backend-role-t4la7amy                             |
+|  arn:aws:iam::343536181245:role/service-role/smart-crop-heif-test-role-xwo9l50q                                                                       |  smart-crop-heif-test-role-xwo9l50q                                |
+|  arn:aws:iam::343536181245:role/service-role/smart-crop-test-role-qlzwi2db                                                                            |  smart-crop-test-role-qlzwi2db                                     |
+|  arn:aws:iam::343536181245:role/sqs-allow-dev-main-admin-local-2023                                                                                   |  sqs-allow-dev-main-admin-local-2023                               |
+|  arn:aws:iam::343536181245:role/StackSet-AzureArcMultiClo-EC2SSMIAMRoleAutoAssignme-Y7lwE1U60leK                                                      |  StackSet-AzureArcMultiClo-EC2SSMIAMRoleAutoAssignme-Y7lwE1U60leK  |
+|  arn:aws:iam::343536181245:role/stacksets-exec-122a0a53add8c89d1b1a77b528bff1be                                                                       |  stacksets-exec-122a0a53add8c89d1b1a77b528bff1be                   |
+|  arn:aws:iam::343536181245:role/stg-usea1-devportal-main-ECSExecutionTaskRole-iam-role                                                                |  stg-usea1-devportal-main-ECSExecutionTaskRole-iam-role            |
+|  arn:aws:iam::343536181245:role/stg-usea1-devportal-main-ECSTaskRole-iam-role                                                                         |  stg-usea1-devportal-main-ECSTaskRole-iam-role                     |
+|  arn:aws:iam::343536181245:role/service-role/StopUntaggedRDSandEC2Instances-role-xy8o9anm                                                             |  StopUntaggedRDSandEC2Instances-role-xy8o9anm                      |
+|  arn:aws:iam::343536181245:role/TagUntaggedRole                                                                                                       |  TagUntaggedRole                                                   |
+|  arn:aws:iam::343536181245:role/service-role/team-trees-alert-role-mv7q6q6v                                                                           |  team-trees-alert-role-mv7q6q6v                                    |
+|  arn:aws:iam::343536181245:role/service-role/test-chatbot-role                                                                                        |  test-chatbot-role                                                 |
+|  arn:aws:iam::343536181245:role/service-role/test-faces-detection-role-0k4wzlju                                                                       |  test-faces-detection-role-0k4wzlju                                |
+|  arn:aws:iam::343536181245:role/service-role/test-role-r8hdbx8c                                                                                       |  test-role-r8hdbx8c                                                |
+|  arn:aws:iam::343536181245:role/ubuntu-upgrade-role                                                                                                   |  ubuntu-upgrade-role                                               |
++-------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------+
+
+=== ECR Repositories ===
+-----------------------------------------------------------------------------------------------------------------------------------
+|                                                      DescribeRepositories                                                       |
++-----------------------------------------+---------------------------------------------------------------------------------------+
+|                  Name                   |                                          URI                                          |
++-----------------------------------------+---------------------------------------------------------------------------------------+
+|  cloud-provider-instagram               |  343536181245.dkr.ecr.us-east-1.amazonaws.com/cloud-provider-instagram                |
+|  tint-recommendation-api                |  343536181245.dkr.ecr.us-east-1.amazonaws.com/tint-recommendation-api                 |
+|  tint-recommendation-db-limits          |  343536181245.dkr.ecr.us-east-1.amazonaws.com/tint-recommendation-db-limits           |
+|  storage-mux                            |  343536181245.dkr.ecr.us-east-1.amazonaws.com/storage-mux                             |
+|  uploads-quic-nginx                     |  343536181245.dkr.ecr.us-east-1.amazonaws.com/uploads-quic-nginx                      |
+|  providers-pclear                       |  343536181245.dkr.ecr.us-east-1.amazonaws.com/providers-pclear                        |
+|  dev-providers-zip-ecr                  |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-zip-ecr                   |
+|  providers-docs-ecr                     |  343536181245.dkr.ecr.us-east-1.amazonaws.com/providers-docs-ecr                      |
+|  dev-providers-docs-ecr                 |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-docs-ecr                  |
+|  dev-providers-enhance-ecr              |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-enhance-ecr               |
+|  dev-providers-gif-ecr                  |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-gif-ecr                   |
+|  dev-providers-preview-ecr              |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-preview-ecr               |
+|  dev-providers-chrome-ecr               |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-chrome-ecr                |
+|  dev-python-ecr                         |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-python-ecr                          |
+|  dev-corsair-ecr                        |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-corsair-ecr                         |
+|  cloud-provider-tint                    |  343536181245.dkr.ecr.us-east-1.amazonaws.com/cloud-provider-tint                     |
+|  cloud-provider-googledrive             |  343536181245.dkr.ecr.us-east-1.amazonaws.com/cloud-provider-googledrive              |
+|  cloud-provider-dropbox                 |  343536181245.dkr.ecr.us-east-1.amazonaws.com/cloud-provider-dropbox                  |
+|  providers-geoproxy                     |  343536181245.dkr.ecr.us-east-1.amazonaws.com/providers-geoproxy                      |
+|  tint-recommendation-vector-worker      |  343536181245.dkr.ecr.us-east-1.amazonaws.com/tint-recommendation-vector-worker       |
+|  tint-recommendation-clustering-worker  |  343536181245.dkr.ecr.us-east-1.amazonaws.com/tint-recommendation-clustering-worker   |
+|  dev-uploads-ecr                        |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-uploads-ecr                         |
+|  dev-devportal-main                     |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-devportal-main                      |
+|  dev-providers-pclear-ecr               |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-pclear-ecr                |
+|  workflows-ga-development               |  343536181245.dkr.ecr.us-east-1.amazonaws.com/workflows-ga-development                |
+|  dev-alpine-ecr                         |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-alpine-ecr                          |
+|  dev-devportal-ecr                      |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-devportal-ecr                       |
+|  dev-sigsci-agent-ecr                   |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-sigsci-agent-ecr                    |
+|  dev-providers-content-intelligence-ecr |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-content-intelligence-ecr  |
+|  dev-feature-switch                     |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-feature-switch                      |
+|  dev-usea1-webhook-producer             |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-usea1-webhook-producer              |
+|  image-upscaling-api-dev                |  343536181245.dkr.ecr.us-east-1.amazonaws.com/image-upscaling-api-dev                 |
+|  tint-recommendation-db-worker          |  343536181245.dkr.ecr.us-east-1.amazonaws.com/tint-recommendation-db-worker           |
+|  tint-recommendation-webhooks-worker    |  343536181245.dkr.ecr.us-east-1.amazonaws.com/tint-recommendation-webhooks-worker     |
+|  uploads-quic                           |  343536181245.dkr.ecr.us-east-1.amazonaws.com/uploads-quic                            |
+|  dev-usea1-devportal-main-ecs           |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-usea1-devportal-main-ecs            |
+|  dev-nginx-ecr                          |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-nginx-ecr                           |
+|  dev-cloudrouter-ecr                    |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-cloudrouter-ecr                     |
+|  dev-taskrouter-ecr                     |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-taskrouter-ecr                      |
+|  workflows-api                          |  343536181245.dkr.ecr.us-east-1.amazonaws.com/workflows-api                           |
+|  dev-providers-video-ecr                |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-video-ecr                 |
+|  dev-providers-manager-ecr              |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-manager-ecr               |
+|  dev-providers-pdf-ecr                  |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-pdf-ecr                   |
+|  dev-providers-metadata-ecr             |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-metadata-ecr              |
+|  filepicker/providers-pdf/build         |  343536181245.dkr.ecr.us-east-1.amazonaws.com/filepicker/providers-pdf/build          |
+|  dam-eventlogger-api-ecr                |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dam-eventlogger-api-ecr                 |
+|  dev-usea1-webhook-consumer             |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-usea1-webhook-consumer              |
+|  cloud-provider-unsplash                |  343536181245.dkr.ecr.us-east-1.amazonaws.com/cloud-provider-unsplash                 |
+|  dev-storage-mux-ecr                    |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-storage-mux-ecr                     |
+|  dev-providers-ffmpeg-ecr               |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-ffmpeg-ecr                |
+|  dev-cloudrouter-nginx-ecr              |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-cloudrouter-nginx-ecr               |
+|  dev-providers-antivirus-ecr            |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-antivirus-ecr             |
+|  dev-providers-cloudconvert-ecr         |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-cloudconvert-ecr          |
+|  dev-providers-requests-ecr             |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-requests-ecr              |
+|  dev-providers-screenshot-ecr           |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-providers-screenshot-ecr            |
+|  dev-uploads-nginx-ecr                  |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-uploads-nginx-ecr                   |
+|  dev-lacework-ecr                       |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-lacework-ecr                        |
+|  dev-qa-selenium-ecr                    |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-qa-selenium-ecr                     |
+|  logstash                               |  343536181245.dkr.ecr.us-east-1.amazonaws.com/logstash                                |
+|  dev-usea1-webhook-manager              |  343536181245.dkr.ecr.us-east-1.amazonaws.com/dev-usea1-webhook-manager               |
++-----------------------------------------+---------------------------------------------------------------------------------------+
+
+=== S3 Buckets ===
+------------------------------------------------------------------------------------------------
+|                                          ListBuckets                                         |
++----------------------------+-----------------------------------------------------------------+
+|           Created          |                              Name                               |
++----------------------------+-----------------------------------------------------------------+
+|  2025-06-18T15:28:03+00:00 |  56ab913c1d3a45f1a19689c399072541-logs                          |
+|  2025-12-17T15:59:02+00:00 |  aws-quicksetup-patchpolicy-343536181245-33mgp                  |
+|  2025-12-17T15:58:33+00:00 |  aws-quicksetup-patchpolicy-access-log-343536181245-a22e-33mgp  |
+|  2021-11-29T16:25:39+00:00 |  bkwi-s3-access-test                                            |
+|  2024-01-26T20:57:07+00:00 |  dev.filestack.org                                              |
+|  2026-04-03T11:18:04+00:00 |  development-secure-us-east-1b-343536181245-us-east-1-an        |
+|  2025-05-14T15:10:12+00:00 |  do-not-delete-ssm-diagnosis-343536181245-us-east-1-sccey       |
+|  2025-03-03T10:23:31+00:00 |  filestack-ami-builder-packages-development                     |
+|  2020-07-21T08:15:47+00:00 |  filestack-converse-cloudconvert-dev                            |
+|  2019-12-13T08:17:03+00:00 |  filestack-converse-dev                                         |
+|  2025-04-11T18:54:22+00:00 |  filestack-dev-admin-api-prv-nlb-logs                           |
+|  2021-06-08T10:02:01+00:00 |  filestack-dev-cloudtrail-logs                                  |
+|  2025-04-10T19:23:45+00:00 |  filestack-dev-default-pub-nlb-logs                             |
+|  2024-09-23T11:03:52+00:00 |  filestack-dev-events-pub-nlb-logs                              |
+|  2025-04-11T16:41:53+00:00 |  filestack-dev-webhooks-prv-nlb-logs                            |
+|  2024-05-12T16:14:03+00:00 |  filestack-development-assets                                   |
+|  2020-12-02T09:43:27+00:00 |  filestack-development-bucket-test-s3                           |
+|  2024-06-28T10:16:52+00:00 |  filestack-development-cost-usage-report                        |
+|  2019-12-13T08:17:18+00:00 |  filestack-lambda-dev                                           |
+|  2020-01-23T12:44:17+00:00 |  filestack-lambda-development                                   |
+|  2024-11-21T09:15:06+00:00 |  filestack-outschool-migration-test                             |
+|  2021-11-29T11:49:27+00:00 |  filestack-qa-conversion-test                                   |
+|  2022-01-21T11:43:24+00:00 |  filestack-qa-testing-bucket                                    |
+|  2026-02-26T06:13:14+00:00 |  filestack-rabbitmq-demo                                        |
+|  2020-07-02T11:47:30+00:00 |  filestack-service-account-s3                                   |
+|  2019-12-10T09:33:15+00:00 |  filestack-terraform-states-development                         |
+|  2026-01-30T07:16:12+00:00 |  filestack-uploads-test-shipyard                                |
+|  2022-11-23T04:16:58+00:00 |  fs-cel-test                                                    |
+|  2021-09-21T08:20:47+00:00 |  fs-qa-test-assets                                              |
+|  2024-01-26T20:53:04+00:00 |  pickertest.dev.filestack.org                                   |
+|  2021-11-29T11:34:07+00:00 |  qa-test-conversion                                             |
+|  2025-06-18T15:28:02+00:00 |  rackspace-8c2efecb22ccb9bb25eabe95a6cffc51da2aff6e             |
+|  2025-02-04T18:38:55+00:00 |  release-demo-cluster-g42c10z-static-builds                     |
+|  2025-11-05T07:39:01+00:00 |  s3-shipyard-test                                               |
+|  2026-03-17T12:43:23+00:00 |  s3-test-vambalappa                                             |
+|  2026-02-06T08:02:52+00:00 |  shipyard-assets                                                |
+|  2020-05-19T07:34:24+00:00 |  staging-mary-test                                              |
+|  2026-02-06T07:56:40+00:00 |  static.shipyard.com                                            |
+|  2024-03-14T15:55:20+00:00 |  static1.dev.filestack.org                                      |
+|  2026-01-21T07:23:48+00:00 |  test-bucket-filestack-uploads                                  |
+|  2025-10-17T11:31:32+00:00 |  test-schema-filestack-shipyard                                 |
++----------------------------+-----------------------------------------------------------------+
+
+=== ECS CLUSTERS ===
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/filestack-feature-switch-cluster
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/dev-usea1-cloudrouter-ecs
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/prd-usea1-ecs-main
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/filestack-feature-switch-cluster-test
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/prd-usea1-logstash-main
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/dev-usea1-devportal-main-ecs
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/ECSInstance_Metrics_cluster01
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/dev-usea1-uploads-ecs
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/dev-usea1-cp-ecs
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/dev-usea1-taskrouter-ecs
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/dev-usea1-storage-mux-ecs
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/dev-usea1-corsair-ecs
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/dev-usea1-providers-ecs
+
+=== ECS SERVICES ===
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/filestack-feature-switch-cluster
+  - arn:aws:ecs:us-east-1:343536181245:service/filestack-feature-switch-cluster/filestack-feature-switch-service
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/dev-usea1-cloudrouter-ecs
+  - arn:aws:ecs:us-east-1:343536181245:service/dev-usea1-cloudrouter-ecs/dev-usea1-cloudrouter-cloudrouter-ecs-service
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/prd-usea1-ecs-main
+  - arn:aws:ecs:us-east-1:343536181245:service/prd-usea1-ecs-main/prd-dam-event-api-main
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/filestack-feature-switch-cluster-test
+  - arn:aws:ecs:us-east-1:343536181245:service/filestack-feature-switch-cluster-test/filestack-feature-switch-service-test
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/prd-usea1-logstash-main
+  - arn:aws:ecs:us-east-1:343536181245:service/prd-usea1-logstash-main/prd-usea1-logstash-service-main
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/dev-usea1-devportal-main-ecs
+  - arn:aws:ecs:us-east-1:343536181245:service/dev-usea1-devportal-main-ecs/dev-usea1-devportal-ecs-service
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/dev-usea1-uploads-ecs
+  - arn:aws:ecs:us-east-1:343536181245:service/dev-usea1-uploads-ecs/dev-usea1-uploads-uploads-ecs-service
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/dev-usea1-cp-ecs
+  - arn:aws:ecs:us-east-1:343536181245:service/dev-usea1-cp-ecs/dev-usea1-cp-dropbox-ecs-service
+  - arn:aws:ecs:us-east-1:343536181245:service/dev-usea1-cp-ecs/dev-usea1-cp-googledrive-ecs-service
+  - arn:aws:ecs:us-east-1:343536181245:service/dev-usea1-cp-ecs/dev-usea1-cp-instagram-ecs-service
+  - arn:aws:ecs:us-east-1:343536181245:service/dev-usea1-cp-ecs/dev-usea1-cp-unsplash-ecs-service
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/dev-usea1-taskrouter-ecs
+  - arn:aws:ecs:us-east-1:343536181245:service/dev-usea1-taskrouter-ecs/dev-usea1-taskrouter-taskrouter-main-ecs-service
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/dev-usea1-storage-mux-ecs
+  - arn:aws:ecs:us-east-1:343536181245:service/dev-usea1-storage-mux-ecs/dev-usea1-storage-mux-storage-mux-ecs-service
+Cluster: arn:aws:ecs:us-east-1:343536181245:cluster/dev-usea1-corsair-ecs
+  - arn:aws:ecs:us-east-1:343536181245:service/dev-usea1-corsair-ecs/dev-usea1-corsair-ecs-service
+
+=== RDS Instances ===
+-----------------------------------------------------------
+|                   DescribeDBInstances                   |
++----------+--------------------------------+-------------+
+|  Engine  |              ID                |   Status    |
++----------+--------------------------------+-------------+
+|  postgres|  bocuma-main-dev               |  available  |
+|  postgres|  dam-event-logger-main         |  available  |
+|  postgres|  dev-filestack-feature-switch  |  available  |
++----------+--------------------------------+-------------+
+
+=== DynamoDB Tables ===
+------------------------------------------------
+|                  ListTables                  |
++----------------------------------------------+
+||                 TableNames                 ||
+|+--------------------------------------------+|
+||  dev-taskrouter-main                       ||
+||  dev-usea1-providers-video-request-dynamo  ||
+||  dev-usea1-providers-video-result-dynamo   ||
+||  filestack-terraform-locks-development     ||
+||  quarantined_files                         ||
+||  route-table                               ||
+|+--------------------------------------------+|
